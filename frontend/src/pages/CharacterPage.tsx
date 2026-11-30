@@ -37,7 +37,10 @@ export default function CharacterPage() {
   return (
     <article>
       <h2>
-        {character.name} (n°{id})<button onClick={hDeleteCharacter}>X</button>
+        {character.name} (n°{id})
+        <button className="button" onClick={hDeleteCharacter}>
+          X
+        </button>
       </h2>
       <p className="category">{character.category}</p>
       <p className="image">
