@@ -45,3 +45,6 @@ Afficher une carte (ou plusieurs) en créant une base de donnée dans le back-en
   - Création d'un bouton supprimer dans CharacterPage.tsx
     - Ajout d'une demande de confirmation
     - Ajout de toats
+
+- 28/11/2026:
+  - Sur la branche "personalized", ajout d'un footer et mise en page des pages HomePage.tsx et CharacterPage.tsx
