@@ -48,3 +48,5 @@ Afficher une carte (ou plusieurs) en créant une base de donnée dans le back-en
 
 - 30/11/2026:
   - Sur la branche "personalized", ajout d'un footer et mise en page des pages HomePage.tsx et CharacterPage.tsx
+  - Sur la branche "dev", en back-end, ajout d'une nouvelle route pour la création d'un character
+    - En front-end, ajout d'un formulaire
