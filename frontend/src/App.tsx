@@ -3,6 +3,7 @@ import "./css/App.css";
 import HomePage from "./pages/HomePage";
 import CharacterPage from "./pages/CharacterPage";
 import Header from "./pages/Header";
+import Footer from "./pages/Footer";
 
 function App() {
   return (
@@ -21,6 +22,7 @@ function App() {
         <Route path="/" element={<HomePage />} />
         <Route path="/:id" element={<CharacterPage />} />
       </Routes>
+      <Footer />
     </>
   );
 }

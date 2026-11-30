@@ -26,7 +26,7 @@ export default function HomePage() {
                 {character.name}
               </Link>
               <Link className="image" to={`/${character.id}`}>
-                <img src={character.image} alt={character.name} />
+                {/* <img src={character.image} alt={character.name} /> */}
               </Link>
             </div>
           </p>
