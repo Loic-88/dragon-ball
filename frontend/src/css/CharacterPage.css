@@ -1,0 +1,34 @@
+h2 {
+  display: flex;
+  justify-content: center;
+}
+
+.button {
+  border-radius: 1rem;
+  padding-left: 0.5vw;
+  padding-right: 0.5vw;
+}
+
+.image {
+  display: flex;
+  justify-content: center;
+  background-color: var(--main-color);
+  margin-left: 40vw;
+  margin-right: 40vw;
+  border-radius: 1rem;
+}
+
+.category {
+  display: flex;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.description {
+  display: flex;
+  justify-content: center;
+  text-align: justify;
+  margin-left: 30vw;
+  margin-right: 30vw;
+  margin-bottom: 15vh;
+}

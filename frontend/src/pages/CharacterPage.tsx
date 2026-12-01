@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router";
 import type { Character } from "../types/Character";
 import { toast } from "react-toastify";
+import "../css/CharacterPage.css";
 
 export default function CharacterPage() {
   const { id } = useParams();
@@ -36,13 +37,16 @@ export default function CharacterPage() {
   return (
     <article>
       <h2>
-        {character.name} (n°{id})<button onClick={hDeleteCharacter}>X</button>
+        {character.name} (n°{id})
+        <button className="button" onClick={hDeleteCharacter}>
+          X
+        </button>
       </h2>
-      <p>
+      <p className="category">{character.category}</p>
+      <p className="image">
         <img src={character.image} alt={character.name} />
       </p>
-      <p>{character.category}</p>
-      <p>{character.description}</p>
+      <p className="description">{character.description}</p>
     </article>
   );
 }
