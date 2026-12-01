@@ -1,12 +1,3 @@
-/*
-- type evt: SubmitEvent<HTMLFormElement>
-- headers: { "Content-Type": "application/json" },
-- body: JSON.stringify(data),
-- const data = Object.fromEntries(formData);
-
-ℹ️ Version formData seul: bonne pour l'upload de fichiers (backend->multer)
-*/
-
 import type { SubmitEvent } from "react";
 
 export default function CreateCharacterPage() {
@@ -28,11 +19,19 @@ export default function CreateCharacterPage() {
       <form onSubmit={hSubmit}>
         <label>
           Name
-          <input type="name" name="name" />
+          <input type="text" name="name" />
         </label>
         <label>
           Category
           <textarea name="category"></textarea>
+        </label>
+        <label>
+          Description
+          <textarea name="description"></textarea>
+        </label>
+        <label>
+          Image
+          <input type="url" name="image" />
         </label>
         <button type="submit">Enregistrer</button>
       </form>

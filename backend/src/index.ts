@@ -36,7 +36,7 @@ app.get("/characters/:id", async (req, res) => {
   res.json(rows[0]);
 });
 
-app.delete("/character/:id", async (req, res) => {
+app.delete("/characters/:id", async (req, res) => {
   const { rows } = await db.query("DELETE FROM character WHERE id=$1", [
     Number(req.params.id),
   ]);
@@ -46,7 +46,7 @@ app.delete("/character/:id", async (req, res) => {
 app.post("/characters", async (req, res) => {
   const { rows } = await db.query(
     `INSERT INTO character (name, category, description, image) VALUES ($1, $2, $3, $4)`,
-    [req.body.title, req.body.content],
+    [req.body.name, req.body.category, req.body.description, req.body.image],
   );
 
   res.json(rows);
