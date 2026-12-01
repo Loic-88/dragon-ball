@@ -1,4 +1,4 @@
-import express from "express";
+import express, { json } from "express";
 import { config } from "dotenv";
 import cors from "cors";
 import { Pool } from "pg";
@@ -7,6 +7,7 @@ config();
 const PORT = process.env.API_PORT;
 const app = express();
 app.use(cors());
+app.use(json());
 
 const db = new Pool({
   host: process.env.PG_HOST,
@@ -35,11 +36,20 @@ app.get("/characters/:id", async (req, res) => {
   res.json(rows[0]);
 });
 
-app.delete("/character/:id", async (req, res) => {
+app.delete("/characters/:id", async (req, res) => {
   const { rows } = await db.query("DELETE FROM character WHERE id=$1", [
     Number(req.params.id),
   ]);
   res.json(rows[0]);
+});
+
+app.post("/characters", async (req, res) => {
+  const { rows } = await db.query(
+    `INSERT INTO character (name, category, description, image) VALUES ($1, $2, $3, $4)`,
+    [req.body.name, req.body.category, req.body.description, req.body.image],
+  );
+
+  res.json(rows);
 });
 
 app.listen(PORT, () => {
