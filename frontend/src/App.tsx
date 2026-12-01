@@ -9,28 +9,23 @@ import Footer from "./pages/Footer";
 function App() {
   return (
     <>
+      <Header />
       <header>
         <nav>
-          <ul>
+          <ul className="navigation">
             <li>
-              <Link to="/">Back to la maison !</Link>
+              <Link className="nav" to="/">
+                Back to la maison !
+              </Link>
             </li>
             <li>
-              <Link to="/createCharacter">Créer un Character</Link>
+              <Link className="nav" to="/createCharacter">
+                Créer un Character
+              </Link>
             </li>
           </ul>
         </nav>
       </header>
-      <Header />
-      <nav>
-        <ul>
-          <li>
-            <Link className="retour" to="/">
-              Back to la maison !
-            </Link>
-          </li>
-        </ul>
-      </nav>
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/:id" element={<CharacterPage />} />
