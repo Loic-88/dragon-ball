@@ -15,7 +15,7 @@ export default function CreateCharacterPage() {
 
   return (
     <>
-      <h1>Créer un nouveau Character</h1>
+      <h1>Créer un nouveau personnage</h1>
       <form onSubmit={hSubmit}>
         <label>
           Name

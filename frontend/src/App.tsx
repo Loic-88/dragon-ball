@@ -15,12 +15,12 @@ function App() {
           <ul className="navigation">
             <li>
               <Link className="nav" to="/">
-                Back to la maison !
+                Accueil
               </Link>
             </li>
             <li>
               <Link className="nav" to="/createCharacter">
-                Créer un Character
+                Créer un Personnage
               </Link>
             </li>
           </ul>
