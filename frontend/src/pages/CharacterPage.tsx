@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { useNavigate, useParams } from "react-router";
+import { Link, useNavigate, useParams } from "react-router";
 import type { Character } from "../types/Character";
 import { toast } from "react-toastify";
 import "../css/CharacterPage.css";
@@ -24,7 +24,7 @@ export default function CharacterPage() {
         method: "DELETE",
       });
       navigate("/");
-      toast("Article supprimé avec succès !");
+      toast("Personnage supprimé avec succès !");
     }
     // sinon
     //   🤷
@@ -39,8 +39,9 @@ export default function CharacterPage() {
       <h2>
         {character.name} (n°{id})
         <button className="button" onClick={hDeleteCharacter}>
-          X
+          ❌
         </button>
+        <Link to={`/editCharacter/${id}`}>✏️</Link>
       </h2>
       <p className="category">{character.category}</p>
       <p className="image">
