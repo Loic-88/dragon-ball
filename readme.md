@@ -55,3 +55,6 @@ Afficher une carte (ou plusieurs) en créant une base de donnée dans le back-en
   - Fix erreurs au niveau du formulaire
   - Merge de la branche "dev" vers la branche "personalized"
     - Modifications CSS
+
+- 02/12/2026:
+  - Modifications CSS
