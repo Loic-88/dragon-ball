@@ -53,3 +53,10 @@ Afficher une carte (ou plusieurs) en créant une base de donnée dans le back-en
 
 - 01/12/2026:
   - Fix erreurs au niveau du formulaire
+  - Merge de la branche "dev" vers la branche "personalized"
+    - Modifications CSS
+
+- 02/12/2026:
+  - Modifications CSS
+  - Dans le back-end, création d'une nouvelle route pour modifier un character
+    - Dans le front-end, création d'une nouvelle page pour gérer la modification d'un character
