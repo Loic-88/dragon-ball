@@ -2,6 +2,7 @@ import { useEffect, useState, type SubmitEvent } from "react";
 import { useNavigate, useParams } from "react-router";
 import type { Character } from "../types/Character";
 import { toast } from "react-toastify";
+import "../css/EditCharacterPage.css";
 
 export default function EditLogPage() {
   const { id } = useParams();
@@ -41,29 +42,43 @@ export default function EditLogPage() {
         Edition du Personnage n°{id}: {character.name}
       </h1>
       <form onSubmit={hSubmit}>
-        <label>
+        <label className="label">
           Name
-          <input type="text" name="name" defaultValue={character.name} />
+          <input
+            className="label"
+            type="text"
+            name="name"
+            defaultValue={character.name}
+          />
         </label>
-        <label>
+        <label className="label">
           Category
           <textarea
+            className="label"
             name="category"
             defaultValue={character.category}
           ></textarea>
         </label>
-        <label>
+        <label className="label">
           Description
           <textarea
+            className="label"
             name="description"
             defaultValue={character.description}
           ></textarea>
         </label>
-        <label>
+        <label className="label">
           Image
-          <input type="url" name="image" defaultValue={character.image} />
+          <input
+            className="label"
+            type="url"
+            name="image"
+            defaultValue={character.image}
+          />
         </label>
-        <button type="submit">Enregistrer</button>
+        <button className="label" type="submit">
+          Enregistrer
+        </button>
       </form>
     </article>
   );

@@ -24,3 +24,10 @@ h1 {
   justify-content: center;
   margin-bottom: 5rem;
 }
+
+@media screen and (max-width: 48rem) {
+  .bloc {
+    margin-left: 35vw;
+    margin-right: 35vw;
+  }
+}
