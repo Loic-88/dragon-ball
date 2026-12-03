@@ -32,3 +32,10 @@ h2 {
   margin-right: 30vw;
   margin-bottom: 15vh;
 }
+
+@media screen and (max-width: 48rem) {
+  .image {
+    margin-left: 25vw;
+    margin-right: 25vw;
+  }
+}

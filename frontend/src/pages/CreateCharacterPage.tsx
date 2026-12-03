@@ -1,4 +1,5 @@
 import type { SubmitEvent } from "react";
+import "../css/CreateCharacterPage.css";
 
 export default function CreateCharacterPage() {
   const hSubmit = (evt: SubmitEvent<HTMLFormElement>) => {
@@ -17,23 +18,25 @@ export default function CreateCharacterPage() {
     <>
       <h1>Créer un nouveau personnage</h1>
       <form onSubmit={hSubmit}>
-        <label>
+        <label className="label">
           Name
-          <input type="text" name="name" />
+          <input className="label" type="text" name="name" />
         </label>
-        <label>
+        <label className="label">
           Category
-          <textarea name="category"></textarea>
+          <textarea className="label" name="category"></textarea>
         </label>
-        <label>
+        <label className="label">
           Description
-          <textarea name="description"></textarea>
+          <textarea className="label" name="description"></textarea>
         </label>
-        <label>
+        <label className="label">
           Image
-          <input type="url" name="image" />
+          <input className="label" type="url" name="image" />
         </label>
-        <button type="submit">Enregistrer</button>
+        <button className="label" type="submit">
+          Enregistrer
+        </button>
       </form>
     </>
   );
